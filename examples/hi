@@ -1,0 +1,10 @@
+from src.gamepkg.game import rungame
+
+def main():
+    print("Hello, World!")
+    rungame()
+
+
+if __name__ == "__main__":
+    main()
+    print(__name__)
